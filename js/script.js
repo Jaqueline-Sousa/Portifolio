@@ -16,7 +16,5 @@ console.log(" Tipo da Variavel idade: " + typeof(idade))
 console.log(" Tipo da Variavel continuar: " + typeof(continuar))
 }
 
-
-
  
 
